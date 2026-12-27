@@ -1,0 +1,19 @@
+{
+    "0": "background",
+    "1": "rov",
+    "2": "plant",
+    "3": "animal_fish",
+    "4": "animal_starfish",
+    "5": "animal_shells",
+    "6": "animal_crab",
+    "7": "animal_eel",
+    "8": "animal_etc",
+    "9": "trash_etc",
+    "10": "trash_fabric",
+    "11": "trash_fishing_gear",
+    "12": "trash_metal",
+    "13": "trash_paper",
+    "14": "trash_plastic",
+    "15": "trash_rubber",
+    "16": "trash_wood"
+}

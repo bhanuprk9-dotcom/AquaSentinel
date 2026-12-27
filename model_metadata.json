@@ -1,0 +1,16 @@
+{
+    "project": "AquaSentinel",
+    "architecture": "U-Net",
+    "input_size": [
+        320,
+        320
+    ],
+    "number_of_classes": 17,
+    "ignore_label": 255,
+    "normalization": "Pixel values divided by 255",
+    "image_resize": "Aspect-ratio-preserving resize with centered padding",
+    "selected_checkpoint": "Balanced U-Net",
+    "test_overall_mean_iou": 0.0942,
+    "test_foreground_mean_iou": 0.0435,
+    "test_background_iou": 0.9049
+}
